@@ -1,0 +1,21 @@
+{
+    "pipeline": "supervised",
+    "traininig_dir": "",
+    "output_dir": "./results",
+    "task": "TestTask",
+    "win_len": 500,
+    "feature_size": 232,
+    "seed": 42,
+    "batch_size": 8,
+    "epochs": 100,
+    "test_splits": "all",
+    "availabel": [
+        "mlp",
+        "lstm",
+        "resnet18",
+        "transformer",
+        "vit",
+        "patchtst",
+        "timesformer1d"
+    ]
+}
